@@ -16,7 +16,7 @@
 
 ### 🕹️ THINK YOU CAN REMEMBER THE SEQUENCE?
 
-👉 **[⚡ PLAY SIMON SAYS ⚡](classy-narwhal-95c298.netlify.app)**
+👉 **[⚡ PLAY SIMON SAYS ⚡](https://classy-narwhal-95c298.netlify.app)**
 
 **How far can you go? 👀**
 
