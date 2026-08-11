@@ -7,15 +7,15 @@ let started = false;
 let level = 0;
 
 let h2 = document.querySelector("h2");
+let startBtn = document.getElementById("startBtn"); // reference to the Start button
 
 
 
 document.addEventListener("keypress", startGame);
 
 h2.addEventListener("click", startGame);
-h2.addEventListener("touchstart", startGame);   // lets mobile taps start the game
 
-document.addEventListener("touchstart", startGame); // tapping anywhere on screen also starts it
+startBtn.addEventListener("click", startGame); // tap a real button to start
 
 
 function startGame() {
@@ -142,9 +142,7 @@ function checkAns(idx) {
 // USER BUTTON CLICK
 // ========================================
 
-function btnPress(e) {
-
-    e.stopPropagation(); 
+function btnPress() {
 
     console.log(this);
 
@@ -171,7 +169,6 @@ let allBtns = document.querySelectorAll(".btn");
 for (let btn of allBtns) {
 
     btn.addEventListener("click", btnPress);
-    btn.addEventListener("touchstart", btnPress); // NEW: mobile tap support on the color buttons too
 
 }
 
